@@ -8,7 +8,7 @@ This wiki provides comprehensive documentation for the temporal-constrained coun
 
 ### [Pipeline Architecture and Implementation](PIPELINE_STRUCTURE.md)
 
-Learn about the new modular pipeline structure that has been implemented in the `improve-prediction-model` branch. This page covers:
+Learn about the new modular pipeline structure that has been implemented. This page covers:
 - Overview of the five core pipeline components (Configuration, Data, Model, LTL, and CF pipelines)
 - Architecture diagram and component interactions
 - Entry-point scripts (`train_model.py`, `generate_counterfactuals.py`, `run_full_pipeline.py`)
